@@ -6,7 +6,7 @@
   <ItemGroup>
     <PackageReference Include="Polly.Extensions" Version="8.9.1" />
     <PackageReference Include="Polly.RateLimiting" Version="8.9.1" />
-    <PackageReference Include="Refit" Version="18.1.0" />
-    <PackageReference Include="Refit.Reflection" Version="18.1.0" />
+    <PackageReference Include="Refit" Version="18.2.1" />
+    <PackageReference Include="Refit.Reflection" Version="18.2.1" />
   </ItemGroup>
 </Project>
